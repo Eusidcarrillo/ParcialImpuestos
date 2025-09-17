@@ -1,0 +1,15 @@
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\bin\Debug\net9.0\DAL.deps.json
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\bin\Debug\net9.0\DAL.dll
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\bin\Debug\net9.0\DAL.pdb
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\bin\Debug\net9.0\Entity.dll
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\bin\Debug\net9.0\Entity.pdb
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\obj\Debug\net9.0\DAL.csproj.AssemblyReference.cache
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\obj\Debug\net9.0\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\obj\Debug\net9.0\DAL.AssemblyInfoInputs.cache
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\obj\Debug\net9.0\DAL.AssemblyInfo.cs
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\obj\Debug\net9.0\DAL.csproj.CoreCompileInputs.cache
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\obj\Debug\net9.0\DAL.csproj.Up2Date
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\obj\Debug\net9.0\DAL.dll
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\obj\Debug\net9.0\refint\DAL.dll
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\obj\Debug\net9.0\DAL.pdb
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\DAL\obj\Debug\net9.0\ref\DAL.dll

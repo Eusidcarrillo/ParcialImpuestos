@@ -1,0 +1,11 @@
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\Entity\bin\Debug\net9.0\Entity.deps.json
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\Entity\bin\Debug\net9.0\Entity.dll
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\Entity\bin\Debug\net9.0\Entity.pdb
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\Entity\obj\Debug\net9.0\Entity.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\Entity\obj\Debug\net9.0\Entity.AssemblyInfoInputs.cache
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\Entity\obj\Debug\net9.0\Entity.AssemblyInfo.cs
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\Entity\obj\Debug\net9.0\Entity.csproj.CoreCompileInputs.cache
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\Entity\obj\Debug\net9.0\Entity.dll
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\Entity\obj\Debug\net9.0\refint\Entity.dll
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\Entity\obj\Debug\net9.0\Entity.pdb
+C:\Users\Estudiantes\Desktop\Impuestos\ParcialImpuestos\Entity\obj\Debug\net9.0\ref\Entity.dll
